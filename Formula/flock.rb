@@ -1,24 +1,24 @@
 class Flock < Formula
   desc "Terminal dashboard for AI coding agents"
   homepage "https://github.com/rmennes/flock"
-  version "0.6.1"
+  version "0.7.0"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/rmennes/flock/releases/download/v0.6.1/flock-v0.6.1-aarch64-apple-darwin.tar.gz"
-      sha256 "d67d4411a91a2c52a93a19220bf54746c5d7176ea20733dc4a3504966f8dff8b"
+      url "https://github.com/rmennes/flock/releases/download/v0.7.0/flock-v0.7.0-aarch64-apple-darwin.tar.gz"
+      sha256 "9ec1aa61b0f0cd9715896bc0c808da66b2a869b6bc15527e1e57dbfebca68563"
     end
     on_intel do
-      url "https://github.com/rmennes/flock/releases/download/v0.6.1/flock-v0.6.1-x86_64-apple-darwin.tar.gz"
-      sha256 "da05c359595470145733a31691307cab5f7c14a7b1c754d4ba0687ab32fe08a7"
+      url "https://github.com/rmennes/flock/releases/download/v0.7.0/flock-v0.7.0-x86_64-apple-darwin.tar.gz"
+      sha256 "94ae3481c091cad492bde9e42e8a81821612fd06bb31d595bb4c333a9a6f303a"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/rmennes/flock/releases/download/v0.6.1/flock-v0.6.1-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "c4b5bd621361f79b49f301cf273977dd22de84d55c57724e6f2efd1d11345995"
+      url "https://github.com/rmennes/flock/releases/download/v0.7.0/flock-v0.7.0-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "0e8be86975d2df40e3b9a51d365e0ed3a9ab3e490aff9849e703ba14d02d1d4e"
     end
   end
 
